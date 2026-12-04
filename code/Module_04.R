@@ -72,6 +72,8 @@ coral_monitoring <- tibble(
 coral_monitoring <- coral_monitoring %>%
   mutate(zone = if_else(depth_m > 30, "Deep Reef", "Shallow Reef"))
 
+coral_monitoring
+
 #Task: Finding out what mutate and >%> do
 ?mutate
 help("%>%", package = "magrittr")
