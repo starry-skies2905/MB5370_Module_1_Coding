@@ -1,4 +1,3 @@
-
 ```{r}
 #--------------------------#
 # MB5370: Techniques in Marine Science 1
@@ -35,7 +34,7 @@ floor(years_old) # rounds down
 years_old <- 25.765
 round (years_old, 2) # comma after the obect to specify argument
 
-?round #go to help
+#?round #go to help
 
 args(round) # use args in the Console
 
@@ -143,4 +142,3 @@ str (my_dataframe)
 # output/ <- For processed tables, figures, and saved objects
 # docs/ <- For your rendered write-ups and final documents
 ```
-

@@ -130,6 +130,9 @@ library(purrr)
 # Map directly and define your expected output type explicitly
 mapped_results <- map_dbl(site_areas, sqrt)
 
+mapped_results
+
+
 # Iterate a summary function over split lists of data 
 iris %>%
   split(.$Species) %>%
