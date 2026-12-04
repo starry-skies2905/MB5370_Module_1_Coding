@@ -1,0 +1,11 @@
+name: Publish Document
+title:
+username:
+account: rpubs
+server: rpubs.com
+hostUrl: rpubs.com
+appId: https://api.rpubs.com/api/v1/document/1480743/da518b954fe14670b647906ed46be81b
+appGuid:
+bundleId: https://api.rpubs.com/api/v1/document/1480743/da518b954fe14670b647906ed46be81b
+url: http://rpubs.com/publish/claim/1480743/649fccad253e4c7593621444bbc55c92
+version: 1
